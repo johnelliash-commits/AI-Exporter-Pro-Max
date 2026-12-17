@@ -1,17 +1,37 @@
-# AI Exporter Pro Max
+<p align="center">
+  <img src="extension/icons/icon256.png" alt="AI Exporter Pro Max logo" width="104" height="104">
+</p>
+<h1 align="center">AI Exporter Pro Max</h1>
+<p align="center"><strong>Turn AI conversations into study notes you can print, annotate and keep.</strong></p>
+<p align="center">Desktop Chrome · Manifest V3 · MIT license · No API key required</p>
 
-AI Exporter Pro Max is a Manifest V3 Chrome extension for saving study conversations as PDFs and combining images with existing PDFs. Preview the content before printing, keep figures beside each other or stack them, and annotate a separate copy of your document.
+<p align="center">
+  <a href="https://github.com/johnelliash-commits/AI-Exporter-Pro-Max/archive/refs/heads/main.zip"><img src="docs/assets/download.svg" width="305" alt="Download for Chrome – current source ZIP"></a>
+</p>
+<p align="center">
+  <a href="#install">Installation</a> ·
+  <a href="docs/HINDI.md">हिंदी गाइड</a> ·
+  <a href="https://github.com/johnelliash-commits/AI-Exporter-Pro-Max/releases/download/v5.3.0/AI-Exporter-Pro-Max-GitHub-5.3.0.zip">v5.3.0 release ZIP</a> ·
+  <a href="PRIVACY.md">Privacy</a> ·
+  <a href="CONTRIBUTING.md">Contribute</a>
+</p>
 
-**Version 5.3.0** · [Install](#install) · [हिंदी गाइड](docs/HINDI.md) · [Contribute](CONTRIBUTING.md) · [Privacy](PRIVACY.md)
+## What you can do
+
+| Task | Tools |
+| --- | --- |
+| Save a conversation | Export one reply, all loaded answers, a selection or the full chat. |
+| Prepare a study sheet | Preview equations, quiz markers, tables and flow diagrams. Switch between side-by-side and stacked figures. |
+| Assemble a PDF | Combine pictures and PDFs, reorder pages, add text, highlight or draw. |
 
 ## Install
 
-1. Download the source ZIP and extract it. Disable any older AI Exporter Pro Max installation.
-2. Open `chrome://extensions` in desktop Chrome and enable **Developer mode**.
-3. Click **Load unpacked** and select the **extension** directory containing `manifest.json`. If using a packaged release, select the extracted directory containing the manifest directly.
-4. Reload the chat. Keep the extracted folder on your computer.
+1. [Download the latest source ZIP](https://github.com/johnelliash-commits/AI-Exporter-Pro-Max/archive/refs/heads/main.zip) and extract it. Disable older copies first.
+2. In desktop Chrome, open `chrome://extensions` and turn on **Developer mode**.
+3. Click **Load unpacked**. Open the extracted project and select **extension**, the folder containing `manifest.json`.
+4. Pin the extension and refresh the chat tab. Keep the extracted folder in place.
 
-No build or API key is required to load the extension.
+The download button tracks the current main branch. The versioned release link preserves the original 5.3.0 source package. Both use the **extension** subfolder. No build step is required.
 
 ## Save a conversation
 
