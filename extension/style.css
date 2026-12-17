@@ -1,0 +1,82 @@
+body {
+  font: 15px system-ui;
+  background: #eef3f6;
+  color: #142942;
+  margin: 0;
+}
+aside {
+  width: 290px;
+  padding: 20px;
+}
+h2 {
+  margin: 0 0 14px;
+}
+button,
+label,
+select,
+input {
+  font: inherit;
+  border: 1px solid #cedbe1;
+  background: white;
+  padding: 9px;
+  border-radius: 9px;
+  color: inherit;
+  cursor: pointer;
+}
+button:hover,
+label:hover {
+  background: #d6f3ea;
+  color: #153545;
+}
+aside button {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  text-align: left;
+}
+.primary,
+label {
+  background: #06695e;
+  color: white;
+  border-color: transparent;
+}
+header,
+nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 12px 3%;
+  background: white;
+}
+header {
+  background: #152942;
+  color: white;
+}
+header strong {
+  font-size: 20px;
+  margin-right: auto;
+}
+header input {
+  color: #152942;
+}
+main {
+  text-align: center;
+  padding: 22px;
+}
+canvas {
+  width: min(100%, 850px);
+  background: white;
+  box-shadow: 0 6px 28px #1232;
+  touch-action: none;
+  cursor: crosshair;
+}
+p {
+  line-height: 1.55;
+}
+small {
+  color: #476478;
+}
+#msg {
+  color: #935018;
+}

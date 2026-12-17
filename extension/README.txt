@@ -1,0 +1,15 @@
+AI Exporter Pro Max 5.3 • Desktop Chrome
+Disable older versions. Extract the ZIP. Open chrome://extensions, enable Developer mode, choose Load unpacked and select extension. Reload your chat.
+Access to chatgpt.com and claude.ai lets the extension place Convert to PDF alongside each detected answer and Full chat to PDF at the bottom right. It reads loaded messages locally for export. Preview images may be fetched again from their original sites.
+Choose Convert to PDF beside an answer for that answer only. Choose Full chat to PDF for loaded questions and answers, or use the popup for answers only. Check the preview for missing messages. Keep Original layout or choose Compact, Small or Large images, then Print / Save PDF → Save as PDF. Use A4 and turn off headers and footers. Large diagrams may move to the next page to avoid being cut. If a conversation is only partially loaded, older messages may be missing.
+Open the extension and choose Edit PDF or combine images. Add multiple pictures or PDFs. Switch pages with arrows. Move changes order. Select Text, type, then click a location. Save PDF downloads a separate copy. Save before closing.
+Only loaded answers are available. Interactive elements, selected canvas content, wide equations and remote images may differ. No OCR or direct paragraph editing. Marks are overlays, never use them to redact secrets. Password-protected files unsupported. Rewriting PDFs can invalidate signatures and affect forms. Keep originals.
+Built with pdf-lib 1.17.1 and PDF.js 4.10.38. Licenses included.
+
+If a toolbar is hidden, hover over the answer. Where no action row is detected, look immediately below the message. After installing, refresh all chat tabs. Allow site access for chatgpt.com and claude.ai. The popup still offers Last answer, All answers only, Selected text and Pick an answer. Print / Save PDF opens the print dialog. Choose Save as PDF there.
+
+When author labels are unavailable, the extension tries the visible conversation structure. A layout warning means you should check the preview before saving. Visible conversation can include additional page text. If no reply can be matched, the picker lets you click the answer. Original layout keeps source alignment, hard breaks, text sizes and paragraph spacing where available. Paper width, font availability and page breaks may affect wrapping.
+
+5.1 • Original layout preserves side-by-side comparisons, captions, borders, rounded backgrounds and centered flow steps. For color fills, turn on Background graphics in Chrome print settings. The print button waits for preview images and warns if any are unavailable. Check wide or interactive diagrams before saving.
+
+5.3 • In the Images menu, choose Side by side (default) or Stacked. Check the preview, then Print / Save PDF. Switch layout and print again to keep both versions. Image size is independent of layout. Long text flows and arrow sequences can wrap within the page. Use the extension popup on Gemini. Very wide interactive graphics or complex formulas may differ from their source.

@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "AI Exporter Pro Max",
+  "version": "5.3.0",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "menu.html",
+    "default_title": "AI Exporter Pro Max"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://claude.ai/*",
+        "https://www.claude.ai/*",
+        "https://chat.openai.com/*"
+      ],
+      "js": [
+        "scan.js",
+        "notes.js",
+        "chat.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

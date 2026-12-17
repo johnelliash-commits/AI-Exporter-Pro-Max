@@ -1,0 +1,46 @@
+<!doctype html><meta charset="utf-8" /><title>AI Exporter Pro Max Studio</title
+><link rel="stylesheet" href="style.css" />
+<header>
+  <strong>AI Exporter Pro Max</strong
+  ><label
+    >＋ PDF / Images<input
+      hidden
+      type="file"
+      multiple
+      accept="application/pdf,image/*"
+      id="files" /></label
+  ><input id="namebox" value="Study Notes" size="15" /><button
+    class="primary"
+    id="save"
+  >
+    Save PDF ↓
+  </button>
+</header>
+<nav>
+  <button id="prev">◀</button><b id="count">0 / 0</b
+  ><button id="next">▶</button><button id="left">Move ←</button
+  ><button id="right">Move →</button><button id="rotate">Rotate ↻</button
+  ><button id="del">Delete</button
+  ><select id="tool">
+    <option>Pen</option>
+    <option>Highlight</option>
+    <option>Text</option></select
+  ><input type="color" id="ink" value="#134fbb" /><input
+    id="words"
+    placeholder="Type here, then click a page"
+    size="25"
+  /><input
+    id="size"
+    type="number"
+    value="18"
+    min="6"
+    max="100"
+    style="width: 55px"
+  /><button id="undo">Undo mark</button>
+</nav>
+<main>
+  <p id="info">Choose PDFs or images. Each image becomes a new page.</p>
+  <canvas hidden></canvas>
+</main>
+<script src="lib.js"></script>
+<script type="module" src="editor.js"></script>

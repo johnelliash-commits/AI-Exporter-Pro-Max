@@ -1,0 +1,4 @@
+* text=auto eol=lf
+extension/lib.js -text linguist-vendored
+extension/*.mjs -text linguist-vendored
+extension/licenses/* -text
